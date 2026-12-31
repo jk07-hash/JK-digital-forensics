@@ -317,6 +317,22 @@ digital evidence handling.
 </section>
 
 <!-- CONTACT -->
+ <section class="qr-contact">
+    <h2>Contact Us</h2>
+    <p>Scan to Chat on WhatsApp</p>
+
+    <div id="contactQR"></div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+new QRCode(document.getElementById("contactQR"), {
+    text: "https://wa.me/918489291858",
+    width: 200,
+    height: 200
+});
+</script>
 
 <section class="contact" id="contact">
 
